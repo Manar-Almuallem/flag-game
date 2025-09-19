@@ -1,0 +1,302 @@
+fileFormatVersion: 2
+guid: ac59dcfa062c5914aa951e8f6e2f2dbf
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_shard17_surfaceShatter5_n3d2Mat
+    second: {fileID: 2100000, guid: 5de46ec412f9bc44488198b0d49f9748, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_shard17_surfaceShatter5_n3d3Mat
+    second: {fileID: 2100000, guid: 122050d5e2729e549a8caad9f31b82db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_shard17_surfaceShatter5_n3dMat
+    second: {fileID: 2100000, guid: a8e3f68b72abcff41a0bb76a8176edc2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard13_n3d2Mat
+    second: {fileID: 2100000, guid: 091c72d4aeb83144e952b7408f89668e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard13_n3d3Mat
+    second: {fileID: 2100000, guid: c8eeec0d6796d8545bcaef4de04c23c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard13_n3dMat
+    second: {fileID: 2100000, guid: 33bfa272ba5d23f4fafe7f8148330cf3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard15_n3d2Mat
+    second: {fileID: 2100000, guid: 272b3ab3fa27c254e9a174201235baa3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard15_n3d3Mat
+    second: {fileID: 2100000, guid: 38cda0432c9abc943b17be1291dfdf91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard15_n3dMat
+    second: {fileID: 2100000, guid: 40060abb1a357f64783807a890d85dcd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard18_n3d2Mat
+    second: {fileID: 2100000, guid: 38c2c43e6ace55e468c9c93ea4d044b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard18_n3d3Mat
+    second: {fileID: 2100000, guid: 0bc27333f5269d245bc3725b8ecd9e81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard18_n3dMat
+    second: {fileID: 2100000, guid: 37fa5625b7499f3479a5d8e4222eba15, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard31_n3d2Mat
+    second: {fileID: 2100000, guid: 029c3b1f8ba7a3e4d9ddc06a414d98a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard31_n3d3Mat
+    second: {fileID: 2100000, guid: 244b6deb79eaaa5408f596de5f3246b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard31_n3dMat
+    second: {fileID: 2100000, guid: 43a42b0b1906b3946832c395940c56bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard32_n3d2Mat
+    second: {fileID: 2100000, guid: e76589a5fa06b794e977a0d5344755bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard32_n3d3Mat
+    second: {fileID: 2100000, guid: 6e0f427bb16cdea42a3e42890eb62118, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: group1_surfaceShatter5_shard32_n3dMat
+    second: {fileID: 2100000, guid: e3392dba351a4ec40a5559be3f3fc8b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shard7_surfaceShatter3_n3d2Mat
+    second: {fileID: 2100000, guid: badb30fd11ab41448acb0251ebd91225, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shard7_surfaceShatter3_n3d3Mat
+    second: {fileID: 2100000, guid: e2420107245710c44b61368042176f6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shard7_surfaceShatter3_n3dMat
+    second: {fileID: 2100000, guid: 79be4f5983ce744498ff98702ffb7e7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard10_n3d2Mat
+    second: {fileID: 2100000, guid: 3b1dcd927208f72449bccf8573412c17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard10_n3d3Mat
+    second: {fileID: 2100000, guid: 0cf5d78369e80cf4494ea78be7fff84c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard10_n3dMat
+    second: {fileID: 2100000, guid: 3e78650e563ea4f45b3f4b609dbf12a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard11_n3d2Mat
+    second: {fileID: 2100000, guid: af341196591cc2448a506ff85d35f328, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard11_n3d3Mat
+    second: {fileID: 2100000, guid: ef6080b0080b24145b874ed966c60392, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard11_n3dMat
+    second: {fileID: 2100000, guid: 0b3df7c1ef2cdf147964c2e2c59f8372, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard12_n3d2Mat
+    second: {fileID: 2100000, guid: b314e55e52fb2c74aa68706fac69c75a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard12_n3d3Mat
+    second: {fileID: 2100000, guid: aa98a19835718d4468dfbaa53f895ee8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard12_n3d4Mat
+    second: {fileID: 2100000, guid: 211e225e3686d114483441bcd54ee080, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard12_n3d5Mat
+    second: {fileID: 2100000, guid: 02e6913b1a414c44abd9df04c4d38c04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard12_n3d6Mat
+    second: {fileID: 2100000, guid: a47c54d4bb6eae64bba8817ad9932943, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard12_n3dMat
+    second: {fileID: 2100000, guid: 6cad9019a80677d4e83461e2de871c4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard8_n3d2Mat
+    second: {fileID: 2100000, guid: 23dc9a15a263286488f3730e4676fc96, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard8_n3d3Mat
+    second: {fileID: 2100000, guid: 976a41190458cbb4a9e7236bf7fbc6ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard8_n3dMat
+    second: {fileID: 2100000, guid: 03de920a76599744e847697efdb2b276, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard9_n3d2Mat
+    second: {fileID: 2100000, guid: 1f3ff26ad6d93f04a8b1fa8724eb4b11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard9_n3d3Mat
+    second: {fileID: 2100000, guid: 190cc73b13c2be547a30e86bcc760efb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: surfaceShatter3_shard9_n3dMat
+    second: {fileID: 2100000, guid: 3b05fee5d3ef57c4ab54d252f6d0468e, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

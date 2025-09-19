@@ -1,0 +1,311 @@
+newmtl 20_-_Default2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+Pm 0
+adobe_translucence 0
+map_Pr majles_najdi 1/20_-_Default2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/20_-_Default2_base_color.png
+norm majles_najdi 1/20_-_Default2_normal.png
+
+newmtl sadu_material
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/sadu_material_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/sadu_material_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/sadu_material_base_color.png
+norm majles_najdi 1/sadu_material_normal.png
+adobe_bump_strength 0.02
+disp majles_najdi 1/sadu_material_height.png
+map_d majles_najdi 1/sadu_material_opacity.png
+
+newmtl markkah 2_material
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/markkah 2_material_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/markkah 2_material_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/markkah 2_material_base_color.png
+norm majles_najdi 1/markkah 2_material_normal.png
+adobe_bump_strength 0.02
+disp majles_najdi 1/markkah 2_material_height.png
+map_d majles_najdi 1/markkah 2_material_opacity.png
+
+newmtl Dark Stone_material4
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/Dark Stone_material4_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/Dark Stone_material4_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/Dark Stone_material4_base_color.png
+norm majles_najdi 1/Dark Stone_material4_normal.png
+disp majles_najdi 1/Dark Stone_material4_height.png
+
+newmtl carpet2_material
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/carpet2_material_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/carpet2_material_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/carpet2_material_base_color.png
+norm majles_najdi 1/carpet2_material_normal.png
+adobe_bump_strength 0.02
+disp majles_najdi 1/carpet2_material_height.png
+map_d majles_najdi 1/carpet2_material_opacity.png
+
+newmtl carpet1_material
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/carpet1_material_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/carpet1_material_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/carpet1_material_base_color.png
+norm majles_najdi 1/carpet1_material_normal.png
+adobe_bump_strength 0.015
+disp majles_najdi 1/carpet1_material_height.png
+map_d majles_najdi 1/carpet1_material_opacity.png
+
+newmtl white sadu_material2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/white sadu_material2_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/white sadu_material2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/white sadu_material2_base_color.png
+norm majles_najdi 1/white sadu_material2_normal.png
+adobe_bump_strength 0.02
+disp majles_najdi 1/white sadu_material2_height.png
+map_d majles_najdi 1/white sadu_material2_opacity.png
+
+newmtl carpet4_material
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/carpet4_material_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/carpet4_material_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/carpet4_material_base_color.png
+norm majles_najdi 1/carpet4_material_normal.png
+adobe_bump_strength 0.015
+disp majles_najdi 1/carpet4_material_height.png
+map_d majles_najdi 1/carpet4_material_opacity.png
+
+newmtl white sadu_material3
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/white sadu_material3_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/white sadu_material3_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/white sadu_material3_base_color.png
+norm majles_najdi 1/white sadu_material3_normal.png
+adobe_bump_strength 0.02
+disp majles_najdi 1/white sadu_material3_height.png
+map_d majles_najdi 1/white sadu_material3_opacity.png
+
+newmtl carom_material2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/carom_material2_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/carom_material2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/carom_material2_base_color.png
+norm majles_najdi 1/carom_material2_normal.png
+adobe_bump_strength 0.02
+disp majles_najdi 1/carom_material2_height.png
+map_d majles_najdi 1/carom_material2_opacity.png
+
+newmtl Ceramic2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+Pm 0
+adobe_translucence 0
+map_Pr majles_najdi 1/Ceramic2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/Ceramic2_base_color.png
+norm majles_najdi 1/Ceramic2_normal.png
+
+newmtl 03_-_Default2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/03_-_Default2_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/03_-_Default2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/03_-_Default2_base_color.png
+norm majles_najdi 1/03_-_Default2_normal.png
+
+newmtl 19_-_Default2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+Pm 0
+adobe_translucence 0
+Pr 0.6
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/19_-_Default2_base_color.png
+
+newmtl Material_123
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm majles_najdi 1/Material_123_metallic.png
+adobe_translucence 0
+map_Pr majles_najdi 1/Material_123_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/Material_123_base_color.png
+norm majles_najdi 1/Material_123_normal.png
+
+newmtl Wall_Paint2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+Pm 0
+adobe_translucence 0
+map_Pr majles_najdi 1/Wall_Paint2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/Wall_Paint2_base_color.png
+norm majles_najdi 1/Wall_Paint2_normal.png
+
+newmtl 01_-_Default2
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+Pm 0
+adobe_translucence 0
+map_Pr majles_najdi 1/01_-_Default2_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd majles_najdi 1/01_-_Default2_base_color.png
+norm majles_najdi 1/01_-_Default2_normal.png

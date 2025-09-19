@@ -1,0 +1,14 @@
+mdl 1.6;
+
+import ::adobe::materials::*;
+import ::base::*;
+import ::state::*;
+import ::tex::*;
+
+export material root(*)
+  = ::adobe::materials::standard(
+    base_color: color(1.f),
+    roughness: 0.6f,
+    emission: 1.f,
+    emission_color: color(0.f)
+  );

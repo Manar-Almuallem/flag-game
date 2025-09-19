@@ -1,0 +1,37 @@
+newmtl Dry Ancient Terracotta_material
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm saudi pots/Dry Ancient Terracotta_material_metallic.png
+adobe_translucence 0
+map_Pr saudi pots/Dry Ancient Terracotta_material_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd saudi pots/Dry Ancient Terracotta_material_base_color.png
+norm saudi pots/Dry Ancient Terracotta_material_normal.png
+disp saudi pots/Dry Ancient Terracotta_material_height.png
+
+newmtl Dry Ancient Terracotta_material5
+illum 7
+Kd 0.735357 0.735357 0.735357
+adobe_interior_color 1 1 1
+Ni 1.5
+adobe_density 0
+Tr 0
+d 1
+Ka 0 0 0
+Ke 0 0 0
+map_Pm saudi pots/Dry Ancient Terracotta_material5_metallic.png
+adobe_translucence 0
+map_Pr saudi pots/Dry Ancient Terracotta_material5_roughness.png
+Ns 16
+Ks 1 1 1
+map_Kd saudi pots/Dry Ancient Terracotta_material5_base_color.png
+norm saudi pots/Dry Ancient Terracotta_material5_normal.png
+disp saudi pots/Dry Ancient Terracotta_material5_height.png
